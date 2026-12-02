@@ -1,0 +1,10 @@
+{
+  "name": "atos-claude-mcp",
+  "displayName": "Atos-Claude-MCP",
+  "description": "Atos Projetos no Claude: servidor MCP do add-in Atos para o Revit 2027 e skills de processo do escritório.",
+  "author": {
+    "name": "Atos Projetos"
+  },
+  "repository": "https://github.com/AtosProjetos/Atos-Claude-MCP",
+  "keywords": ["revit", "bim", "atos"]
+}

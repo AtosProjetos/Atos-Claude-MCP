@@ -1,0 +1,22 @@
+# Confere a cada push que o plugin continua válido (evita erro humano ao editar skills).
+name: conferir-plugin
+on: [push, pull_request]
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JSON válido, sem "version" e skills com frontmatter
+        run: |
+          set -e
+          for f in .claude-plugin/marketplace.json atos-claude-mcp/.claude-plugin/plugin.json atos-claude-mcp/.mcp.json; do
+            python3 -m json.tool "$f" > /dev/null || { echo "JSON inválido: $f"; exit 1; }
+          done
+          if grep -q '"version"' .claude-plugin/marketplace.json atos-claude-mcp/.claude-plugin/plugin.json; then
+            echo 'Não use "version": com versão fixa ninguém recebe os commits novos.'; exit 1
+          fi
+          for s in atos-claude-mcp/skills/*/SKILL.md; do
+            head -1 "$s" | grep -qx -- '---' || { echo "Skill sem frontmatter: $s"; exit 1; }
+            grep -q '^name:' "$s" && grep -q '^description:' "$s" || { echo "Skill sem name/description: $s"; exit 1; }
+          done
+          echo "Plugin ok."

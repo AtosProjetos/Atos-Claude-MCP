@@ -1,0 +1,14 @@
+{
+  "name": "atos-projetos",
+  "owner": {
+    "name": "Atos Projetos"
+  },
+  "description": "Plugins da Atos Projetos para o Claude.",
+  "plugins": [
+    {
+      "name": "atos-claude-mcp",
+      "source": "./atos-claude-mcp",
+      "description": "Servidor MCP do add-in Atos (Revit 2027) e skills de processo do escritório."
+    }
+  ]
+}
