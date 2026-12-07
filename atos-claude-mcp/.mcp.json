@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "atos": {
-      "command": "${LOCALAPPDATA}/AtosProjetos/Addin/mcp-servidor/Atos.Mcp.Servidor.exe",
-      "args": []
+      "command": "cmd",
+      "args": ["/d", "/c", "${CLAUDE_PLUGIN_ROOT}\\iniciar-mcp.cmd"]
     }
   }
 }
