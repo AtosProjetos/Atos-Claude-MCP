@@ -67,4 +67,5 @@ Cuidados: porta "- → -" de ambiente faltando aparece como falsa saída; porta 
 - Pavimento tipo com ambiente faltando derruba a conferência daquele pavimento: use o pavimento completo e peça a correção.
 - Restaurante sem porta própria: confira na planta por onde ele sai (salão contínuo com outra loja usa as portas dela; aí valem as regras do grupo F para essas portas).
 - Lanço do térreo com espelho diferente dos demais: confira Blondel e a diferença de 0,5 cm.
+- Segunda escada externa proposta para resolver distância: confira (1) se o **patamar no nível de cada pavimento** fica na frente de qual ambiente (o percurso só existe se há porta até ele, sem atravessar outra sala; leia o caminho do lanço com `StairsRun.GetStairsPath()`); (2) NT 2-08 5.5.2.1: PCF 90 no acesso, parede TRRF 120 entre escada e fachada, abertura desprotegida a 3 m (H ≤ 12 m) ou 16 m, separação NT 2-17, TRRF 120; (3) espelho de cada lance com pé-direito diferente entre pavimentos (16 a 19 cm, Blondel e diferença de 0,5 cm entre lanços).
 - Lotação maior que a capacidade das saídas: lotação declarada com termo do proprietário só com decisão da RT (a NT 2-08 não a prevê para todos os grupos).
