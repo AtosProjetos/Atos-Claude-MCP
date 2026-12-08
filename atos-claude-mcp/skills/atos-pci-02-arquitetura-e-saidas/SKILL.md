@@ -46,6 +46,8 @@ Cada achado vira um pedido à arquitetura, com folha/pavimento e o que corrigir.
 - Medida do ponto mais distante até a porta da escada ou da edificação (5.3.3.1).
 - **Sem leiaute** (5.3.3.3; Anexo C obs. C): distância direta, com limite reduzido em 30%. A NT dá como exemplo escritório de plano aberto e galpão; não isenta por grupo. Se uma sala fechada sem leiaute entra nisso é decisão da RT. O texto diverge ("reduzidas em 30%" no 5.3.3.3, "reduzidas a 30%" na obs. C): registre como "a confirmar".
 - "Mais de uma saída" só vale com 10 m entre elas (obs. E).
+- Área técnica (obs. F: equipamentos, sem permanência humana, acesso restrito): mede-se **da porta dela**. Depósito comum não é área técnica por definição; enquadrar é decisão da RT. Recinto fechado sem porta não entra na medida. A única outra dispensa é a do 5.3.3.4 (depósito automatizado do grupo J).
+- Sala no limite: proponha **leiaute** (mesas nas paredes, centro livre, faixa de 1,20 m até a porta) e meça o percurso real; corredor = menor percurso pelos cantos internos.
 - Acima de 2 pavimentos, o número de escadas depende das distâncias (Anexo B obs. C): uma sala acima de 35 m da única escada exige segunda escada ou mudança de planta.
 
 ## Leitura pelo MCP (o que funcionou)
