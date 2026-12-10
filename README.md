@@ -5,7 +5,7 @@ Plugin **Atos-Claude-MCP** do Claude Code (marketplace `atos-projetos`), distrib
 ## O que tem
 
 - `atos-claude-mcp/.mcp.json`: servidor MCP `atos`. Chama o `iniciar-mcp.cmd`, que roda o exe **da versão instalada do add-in** (`%LOCALAPPDATA%\AtosProjetos\Addin\<versao.txt>\mcp-servidor\Atos.Mcp.Servidor.exe`); sem `versao.txt`, cai na pasta fixa `Addin\mcp-servidor\`. O exe não fica aqui: ele vem com o add-in (repo `AtosPlugins`). A pasta fixa só era atualizada com o Claude fechado e ficava presa numa versão antiga (07/12/2026); por isso o plugin não depende mais dela. O `.cmd` não pode escrever nada na saída padrão (é o canal do MCP).
-- `atos-claude-mcp/skills/`: skills de **processo** do escritório (nomes e entregas, biblioteca de famílias, criar família, modelar elétrica, modelar hidrossanitário, memorial descritivo, normas).
+- `atos-claude-mcp/skills/`: skills de **processo** do escritório (nomes e entregas, biblioteca de famílias, criar família, modelar elétrica, modelar hidrossanitário, cotas de espera e níveis, memorial descritivo, normas).
 - As skills **técnicas** (uso seguro, scripts, parâmetros da folha) ficam dentro do servidor MCP (`atos_get_skill`), não aqui.
 
 ## Como atualizar (sem erro humano)
